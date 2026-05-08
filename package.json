@@ -1,0 +1,61 @@
+{
+  "name": "@deepthix/inapp-escape",
+  "version": "0.1.0",
+  "description": "Escape in-app browsers (Instagram, Facebook, TikTok, X, LinkedIn…) and open links in the user's real browser. Cloudflare Worker + framework-agnostic core. Built by Deepthix.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./cloudflare": {
+      "types": "./dist/cloudflare.d.ts",
+      "import": "./dist/cloudflare.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "in-app-browser",
+    "instagram",
+    "facebook",
+    "tiktok",
+    "twitter",
+    "linkedin",
+    "webview",
+    "deeplink",
+    "cloudflare-worker",
+    "deepthix"
+  ],
+  "author": "Deepthix <hello@deepthix.com> (https://deepthix.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/deepthix/inapp-escape#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepthix/inapp-escape.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepthix/inapp-escape/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251201.0",
+    "typescript": "^5.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
